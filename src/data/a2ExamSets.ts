@@ -62,75 +62,75 @@ export const OSD_A2_EXAM_SETS_PART1: ExamSet[] = [
           },
         ],
         sampleDialogueOrSpeech: `• Beruf?:
-Ich bin Elektriker. Ich arbeite bei Ford. Meine Arbeit gefällt mir sehr gut. Dort arbeite ich mit vielen Kollegen zusammen.
+Ich bin Elektriker. Ich arbeite bei Ford. Meine Arbeit gefällt mir sehr gut. Dort arbeite ich mit vielen Kollegen zusammen und wir helfen einander immer, wenn es ein Problem gibt. Manchmal muss ich früh aufstehen, aber der Beruf ist sehr interessant.
 
 • Sprachen?:
-Meine Muttersprache ist Türkisch. Aber ich kann auch ein bisschen Deutsch und Englisch sprechen. Ich lerne seit zwei Jahren Deutsch. Es macht mir Spaß, neue Sprachen zu lernen.
+Meine Muttersprache ist Türkisch. Aber ich kann auch ein bisschen Deutsch und Englisch sprechen. Ich lerne seit zwei Jahren Deutsch, weil ich mich hier besser verständigen möchte. Es macht mir Spaß, neue Sprachen zu lernen, und im Kurs übe ich jeden Tag viele Dialoge.
 
 • ... mache gern ...:
-Ich mache gern Sport. Zweimal pro Woche gehe ich ins Fitnessstudio. Sport ist wichtig für meine Gesundheit.
+Ich mache gern Sport. Zweimal pro Woche gehe ich ins Fitnessstudio, meistens am Dienstag und Donnerstag nach der Arbeit. Sport ist wichtig für meine Gesundheit, und am Wochenende spiele ich auch gern Fußball mit meinen Freunden im Park.
 
 • Reisen?:
-Ich reise gerne. Ich liebe es, neue Städte zu besichtigen. In meiner Freizeit besuche ich gerne interessante Orte und Sehenswürdigkeiten.
+Ich reise gerne. Ich liebe es, neue Städte zu besichtigen, weil man dort viele neue Dinge kennenlernt. In meiner Freizeit besuche ich gerne interessante Orte und Sehenswürdigkeiten, und ich mache auch immer viele Fotos für meine Familie.
 
 • Familie?:
-Ich habe eine kleine Familie. Ich habe eine jüngere Schwester und wohne mit meinen Eltern zusammen. Wir verstehen uns sehr gut und verbringen gerne Zeit zusammen.
+Ich habe eine kleine Familie. Ich habe eine jüngere Schwester und wohne mit meinen Eltern zusammen in einer schönen Wohnung. Wir verstehen uns sehr gut und verbringen gerne Zeit zusammen, besonders am Sonntag beim gemeinsamen Frühstück.
 
 • Musik?:
-Ich höre gerne Musik. Am liebsten höre ich romantische und türkische Musik. Musik entspannt mich nach der Arbeit.
+Ich höre gerne Musik. Am liebsten höre ich romantische und türkische Musik, wenn ich abends zu Hause bin oder mit dem Bus fahre. Musik entspannt mich nach der Arbeit, und manchmal singe ich auch leise mit.
 
 • Mögliche Frage 1 — Wohin reisen Sie gerne?:
-Ich reise gerne in die Türkei. Dort ist das Wetter sehr schön und die Menschen sind sehr nett.
+Ich reise gerne in die Türkei, besonders im Sommer zu meinen Verwandten. Dort ist das Wetter sehr schön warm, das Essen schmeckt fantastisch und die Menschen sind sehr nett.
 
 • Mögliche Frage 2 — Seit wann arbeiten Sie?:
-Ich arbeite seit drei Jahren bei Ford.
+Ich arbeite schon seit drei Jahren als Elektriker bei Ford. Vorher habe ich eine dreijährige Ausbildung gemacht und viel praktische Erfahrung gesammelt.
 
 • Mögliche Frage 3 — Sie haben eine jüngere Schwester? Wo wohnt Ihre Familie?:
-Ja, ich habe eine jüngere Schwester. Meine Familie wohnt in meiner Nähe, etwa drei Kilometer von mir entfernt. Wir wohnen in derselben Stadt.
+Ja, ich habe eine jüngere Schwester, die noch zur Schule geht. Meine Familie wohnt ganz in meiner Nähe, etwa drei Kilometer von meiner Arbeitsstelle entfernt, weil wir alle in derselben Stadt leben.
 
 • Mögliche Frage 4 — Sind Sie verheiratet?:
-Nein, ich bin nicht verheiratet.
+Nein, ich bin noch nicht verheiratet, aber ich habe eine nette Freundin. Wir verbringen viel Freizeit zusammen und möchten später einmal eine eigene Familie gründen.
 
 • Mögliche Frage 5 — Haben Sie Hobbys?:
-Ja, ich habe viele Hobbys. Ich höre Musik und reise gerne.
+Ja, ich habe viele Hobbys für meine Freizeit. Ich höre sehr gerne Musik, mache regelmäßig Sport im Fitnessstudio und reise am liebsten in neue Städte.
 
 • Mögliche Frage 6 — Wie oft besuchen Sie Ihre Familie?:
-Ich wohne mit meinen Eltern zusammen und meine Schwester besucht uns fast jedes Wochenende.`,
+Da ich noch bei meinen Eltern wohne, sehe ich sie jeden Tag beim Abendessen. Meine Tante und meinen Onkel besuchen wir fast jedes Wochenende.`,
         sampleDialogueOrSpeechEn: `• Profession?:
-I am an electrician. I work at Ford. I really enjoy my job. There I work together with many colleagues.
+I am an electrician. I work at Ford. I really enjoy my job. There I work together with many colleagues and we always help each other when there is a problem. Sometimes I have to get up early, but the profession is very interesting.
 
 • Languages?:
-My native language is Turkish. However, I can also speak a little German and English. I have been learning German for two years. I enjoy learning new languages.
+My native language is Turkish. However, I can also speak a little German and English. I have been learning German for two years because I want to communicate better here. I enjoy learning new languages, and in the course I practice many dialogues every day.
 
 • ... like doing ...:
-I like doing sports. Twice a week I go to the gym. Sport is important for my health.
+I like doing sports. Twice a week I go to the gym, usually on Tuesday and Thursday after work. Sport is important for my health, and on the weekend I also like playing soccer with my friends in the park.
 
 • Traveling?:
-I like traveling. I love sightseeing in new cities. In my free time, I like visiting interesting places and sights.
+I like traveling. I love sightseeing in new cities because you get to know many new things there. In my free time, I like visiting interesting places and sights, and I also always take lots of photos for my family.
 
 • Family?:
-I have a small family. I have a younger sister and I live together with my parents. We get along very well and enjoy spending time together.
+I have a small family. I have a younger sister and I live together with my parents in a nice apartment. We get along very well and enjoy spending time together, especially on Sunday during breakfast together.
 
 • Music?:
-I like listening to music. Most of all, I listen to romantic and Turkish music. Music relaxes me after work.
+I like listening to music. Most of all, I listen to romantic and Turkish music when I am at home in the evening or riding the bus. Music relaxes me after work, and sometimes I also sing along quietly.
 
 • Follow-Up Question 1 — Where do you like to travel?:
-I like traveling to Turkey. The weather is very nice there and the people are very kind.
+I like traveling to Turkey, especially in summer to see my relatives. The weather there is very nicely warm, the food tastes fantastic, and the people are very kind.
 
 • Follow-Up Question 2 — Since when have you been working?:
-I have been working at Ford for three years.
+I have already been working as an electrician at Ford for three years. Before that I completed a three-year apprenticeship and gained a lot of practical experience.
 
 • Follow-Up Question 3 — You have a younger sister? Where does your family live?:
-Yes, I have a younger sister. My family lives near me, about three kilometers away from me. We live in the same city.
+Yes, I have a younger sister who still goes to school. My family lives very close to me, about three kilometers away from my workplace, because we all live in the same city.
 
 • Follow-Up Question 4 — Are you married?:
-No, I am not married.
+No, I am not married yet, though I have a nice girlfriend. We spend a lot of free time together and would like to start our own family later on.
 
 • Follow-Up Question 5 — Do you have hobbies?:
-Yes, I have many hobbies. I listen to music and I like traveling.
+Yes, I have many hobbies for my free time. I really enjoy listening to music, do sports regularly at the gym, and like traveling to new cities best.
 
 • Follow-Up Question 6 — How often do you visit your family?:
-I live together with my parents, and my sister visits us almost every weekend.`,
+Since I still live with my parents, I see them every day at dinner. We visit my aunt and uncle almost every weekend.`,
         durationMinutes: 5,
       },
       {
@@ -284,57 +284,69 @@ B: See you Saturday! Bye.`,
           },
         ],
         sampleDialogueOrSpeech: `• Wohnort?:
-Ich wohne seit drei Jahren in Graz. Meine Wohnung liegt in der Nähe vom Zentrum, deshalb kann ich zu Fuß einkaufen gehen. Die Gegend ist ruhig und es gibt viele grüne Bäume.
+Ich wohne seit drei Jahren in Graz. Meine Wohnung liegt in der Nähe vom Zentrum, deshalb kann ich fast jeden Tag zu Fuß einkaufen gehen. Die Gegend ist sehr ruhig und es gibt viele grüne Bäume sowie einen kleinen Park direkt vor dem Haus. Außerdem fahren dort zwei Straßenbahnlinien, sodass ich schnell überall hinkomme.
 
 • Essen & Trinken?:
-Ich koche jeden Abend frisch zu Hause. Am liebsten esse ich Reis mit Gemüse und Salat, weil das gesund ist. Morgens trinke ich immer eine Tasse Tee.
+Ich koche jeden Abend frisch zu Hause, weil mir selbst gekochtes Essen besser schmeckt. Am liebsten esse ich Reis mit Gemüse, Fisch und einem bunten Salat, weil das gesund ist und viel Energie gibt. Morgens trinke ich immer eine große Tasse schwarzen Tee mit Zitrone. Süßigkeiten esse ich nur selten, höchstens am Sonntag ein Stück Kuchen.
 
 • Sprachen?:
-Meine Muttersprache ist Arabisch, aber ich spreche auch gut Englisch und lerne jetzt Deutsch auf Niveau A2. Der Unterricht macht mir viel Spaß, besonders wenn wir Dialoge üben.
+Meine Muttersprache ist Arabisch, aber ich spreche auch gut Englisch und lerne jetzt Deutsch auf Niveau A2. Der Unterricht in der Sprachschule macht mir viel Spaß, besonders wenn wir Partnerdialoge üben. Jeden Abend wiederhole ich zwanzig Minuten neue Wörter, weil ich bald die Prüfung bestehen möchte.
 
 • Wochenende?:
-Am Wochenende schlafe ich zuerst ein bisschen länger. Danach gehe ich auf den Markt, putze meine Wohnung und besuche meine Verwandten.
+Am Wochenende schlafe ich zuerst ein bisschen länger, weil ich unter der Woche früh aufstehen muss. Danach gehe ich auf den Wochenmarkt, putze meine Wohnung und rufe meine Familie an. Am Nachmittag koche ich oft etwas Besonderes oder besuche meine Verwandten zum Kaffee.
 
 • ... mache gern ...:
-In meiner Freizeit mache ich gern Fotos in der Stadt. Außerdem fahre ich bei schönem Wetter oft mit dem Fahrrad am Fluss entlang.
+In meiner Freizeit mache ich gern Fotos von alten Gebäuden und schönen Straßen in der Stadt. Außerdem fahre ich bei schönem Wetter oft mit dem Fahrrad am Fluss entlang, weil die Luft dort frisch ist. Wenn es regnet, bleibe ich lieber zu Hause und schaue eine Dokumentation.
 
 • Freunde?:
-Ich habe drei sehr gute Freunde aus meinem Deutschkurs. Nach dem Unterricht gehen wir manchmal zusammen Kaffee trinken und sprechen auf Deutsch miteinander.
+Ich habe drei sehr gute Freunde aus meinem Deutschkurs, die aus verschiedenen Ländern kommen. Nach dem Unterricht gehen wir manchmal zusammen Kaffee trinken und sprechen nur auf Deutsch miteinander. Am Wochenende kochen wir abwechselnd bei jemandem zu Hause und helfen uns gegenseitig beim Lernen.
 
 • Mögliche Frage 1 — Wie lange wohnen Sie schon dort?:
-Ich wohne seit drei Jahren in dieser Wohnung und fühle mich dort sehr wohl.
+Ich wohne schon seit drei Jahren in dieser Wohnung in Graz und fühle mich dort sehr wohl. Vorher habe ich ein Jahr lang bei meinem Bruder gewohnt, bis ich eine eigene Wohnung gefunden habe.
 
 • Mögliche Frage 2 — Wer kocht bei Ihnen zu Hause am meisten?:
-Meistens koche ich selbst, aber am Sonntag kochen meine Schwester und ich zusammen.
+Meistens koche ich selbst unter der Woche, weil ich sehr gern neue Rezepte ausprobiere. Aber am Sonntag kochen meine Schwester und ich zusammen ein großes Mittagessen für alle.
 
 • Mögliche Frage 3 — Was machen Sie mit Ihren Freunden im Sommer?:
-Im Sommer machen wir oft ein Picknick im Park oder fahren gemeinsam an einen See.`,
+Im Sommer machen wir fast jedes Wochenende ein Picknick im Stadtpark oder fahren gemeinsam mit dem Zug an einen Badesee. Dort schwimmen wir, spielen Karten und bleiben bis zum Sonnenuntergang.
+
+• Mögliche Frage 4 — Warum lernen Sie Deutsch?:
+Ich lerne Deutsch, weil ich hier langfristig leben und in meinem Beruf arbeiten möchte. Außerdem möchte ich mich mit meinen Nachbarn und Kollegen ohne Probleme unterhalten können.
+
+• Mögliche Frage 5 — Wie sieht Ihre Wohnung aus?:
+Meine Wohnung ist nicht sehr groß, aber sie ist sehr hell und hat zwei Zimmer, eine Küche und einen kleinen Balkon. Auf dem Balkon stehen viele bunte Blumen und Kräuter.`,
         sampleDialogueOrSpeechEn: `• Place of residence?:
-I have been living in Graz for three years. My apartment is near the center, so I can go shopping on foot. The neighborhood is quiet and there are many green trees.
+I have been living in Graz for three years. My apartment is near the center, so I can walk to go shopping almost every day. The neighborhood is very quiet and there are many green trees as well as a small park right in front of the building. Furthermore, two tram lines run there so I can get everywhere quickly.
 
 • Food & Drink?:
-I cook fresh at home every evening. Most of all I like eating rice with vegetables and salad because that is healthy. In the morning I always drink a cup of tea.
+I cook fresh at home every evening because homemade food tastes better to me. Most of all I like eating rice with vegetables, fish, and a colorful salad because that is healthy and gives plenty of energy. In the morning I always drink a large cup of black tea with lemon. I eat sweets only rarely, at most a slice of cake on Sunday.
 
 • Languages?:
-My native language is Arabic, but I also speak good English and am now learning German at level A2. I really enjoy the classes, especially when we practice dialogues.
+My native language is Arabic, but I also speak good English and am now learning German at level A2. I really enjoy the classes at the language school, especially when we practice partner dialogues. Every evening I review new words for twenty minutes because I want to pass the exam soon.
 
 • Weekend?:
-On the weekend I first sleep a little longer. Afterward I go to the market, clean my apartment, and visit my relatives.
+On the weekend I first sleep a little longer because during the week I have to get up early. Afterward I go to the weekly market, clean my apartment, and call my family. In the afternoon I often cook something special or visit my relatives for coffee.
 
 • ... like doing ...:
-In my free time I like taking photos in the city. In addition, when the weather is nice, I often ride my bicycle along the river.
+In my free time I like taking photos of old buildings and lovely streets in the city. In addition, when the weather is nice, I often ride my bicycle along the river because the air is fresh there. When it rains, I prefer staying at home and watching a documentary.
 
 • Friends?:
-I have three very good friends from my German course. After class we sometimes go for coffee together and speak German with each other.
+I have three very good friends from my German course who come from different countries. After class we sometimes go for coffee together and only speak German with each other. On the weekend we take turns cooking at someone's place and help each other study.
 
 • Follow-Up Question 1 — How long have you been living there?:
-I have been living in this apartment for three years and feel very comfortable there.
+I have already been living in this apartment in Graz for three years and feel very comfortable there. Before that I lived with my brother for one year until I found my own apartment.
 
 • Follow-Up Question 2 — Who cooks the most at your home?:
-Mostly I cook myself, but on Sunday my sister and I cook together.
+Mostly I cook myself during the week because I really enjoy trying new recipes. However, on Sunday my sister and I cook a big lunch together for everyone.
 
 • Follow-Up Question 3 — What do you do with your friends in summer?:
-In summer we often have a picnic in the park or go to a lake together.`,
+In summer we almost every weekend have a picnic in the city park or take the train together to a swimming lake. There we swim, play cards, and stay until sunset.
+
+• Follow-Up Question 4 — Why are you learning German?:
+I am learning German because I want to live here long-term and work in my profession. In addition, I would like to be able to talk with my neighbors and colleagues without any problems.
+
+• Follow-Up Question 5 — What does your apartment look like?:
+My apartment is not very big, but it is very bright and has two rooms, a kitchen, and a small balcony. On the balcony there are many colorful flowers and herbs.`,
         durationMinutes: 5,
       },
       {
@@ -480,51 +492,69 @@ B: Yes, definitely. See you Saturday!`,
           },
         ],
         sampleDialogueOrSpeech: `• Heimatland?:
-Ich komme aus Marokko, genauer gesagt aus Casablanca. Die Stadt liegt am Meer und hat das ganze Jahr über viele Sonnenstunden. Meine Familie lebt noch dort und wir telefonieren jede Woche.
+Ich komme aus Marokko, genauer gesagt aus Casablanca. Die Stadt liegt direkt am Meer und hat das ganze Jahr über viele Sonnenstunden sowie schöne Strände. Meine Eltern und meine Geschwister leben noch dort, deshalb telefonieren oder schreiben wir uns fast jeden Tag. Im Sommer besuche ich meine Familie für zwei Wochen, weil ich sie sehr vermisse.
 
 • Alltag?:
-Mein Alltag ist ziemlich voll, aber gut organisiert. Morgens fahre ich mit der U-Bahn zur Arbeit und am Nachmittag lerne ich eine Stunde Deutsch. Abends koche ich gerne etwas Warmes.
+Mein Alltag ist ziemlich voll, aber sehr gut organisiert. Morgens stehe ich um sechs Uhr auf, frühstücke schnell und fahre dann mit der U-Bahn zur Arbeit. Am Nachmittag lerne ich nach der Schicht eine Stunde lang Deutsch, damit ich immer besser spreche. Abends koche ich gerne etwas Warmes und entspanne mich bei einer Tasse Minztee.
+
+• Hobbys?:
+In meiner Freizeit habe ich mehrere Hobbys, die mir viel Freude machen. Zweimal pro Woche gehe ich abends ins Schwimmbad, weil Schwimmen gut für den Rücken ist. Außerdem backe ich am Wochenende gern süße Kekse oder treffe meine Freundinnen zu einem langen Spaziergang im Park.
 
 • Arbeit / Studium?:
-Ich arbeite als Krankenpflegerin in einer Klinik. Der Beruf ist manchmal anstrengend, aber ich helfe sehr gerne anderen Menschen. Alle im Team sind sehr freundlich.
+Ich arbeite als Krankenpflegerin in einer großen Klinik im Stadtzentrum. Der Beruf ist manchmal körperlich anstrengend, aber ich helfe sehr gerne anderen Menschen. Alle Ärztinnen und Kollegen im Team sind sehr freundlich und wir unterstützen uns gegenseitig bei der Arbeit.
 
 • ... kaufe gern ...:
-Ich kaufe gern frisches Obst und Gewürze auf dem Markt ein. Außerdem kaufe ich manchmal Bücher auf Deutsch, weil ich mein Lesen verbessern möchte.
+Ich kaufe gern frisches Obst, Gemüse und Gewürze auf dem großen Wochenmarkt ein, weil dort alles frisch und günstig ist. Außerdem kaufe ich manchmal zweisprachige Bücher auf Deutsch, weil ich dadurch viele neue Wörter lerne und mein Lesen schnell verbessere.
 
 • Zukunft?:
-In der Zukunft möchte ich das Zertifikat B1 machen. Danach will ich eine Weiterbildung im Krankenhaus beginnen und noch mehr Erfahrung sammeln.
+In der Zukunft möchte ich bald das Zertifikat B1 bestehen, weil ich das für meinen weiteren Weg brauche. Danach will ich eine berufliche Weiterbildung im Krankenhaus beginnen und noch mehr praktische Erfahrung sammeln. Später möchte ich vielleicht in einer Kinderstation arbeiten.
 
 • Mögliche Frage 1 — Was vermissen Sie aus Ihrem Heimatland?:
-Am meisten vermisse ich das Essen meiner Mutter und die gemeinsamen Abende mit meinen Verwandten.
+Am meisten vermisse ich das traditionelle Essen meiner Mutter und die langen gemeinsamen Abende mit meinen Verwandten. Auch das sonnige Wetter im Winter fehlt mir hier manchmal.
 
 • Mögliche Frage 2 — Wie lange dauert Ihr Weg zur Arbeit?:
-Mit der U-Bahn brauche ich ungefähr zwanzig Minuten bis zur Klinik.
+Mit der U-Bahn brauche ich morgens ungefähr zwanzig Minuten direkt bis zur Klinik. Wenn das Wetter schön ist, fahre ich die Strecke manchmal auch mit dem Fahrrad.
 
 • Mögliche Frage 3 — Was für Bücher lesen Sie am liebsten?:
-Ich lese am liebsten kurze Geschichten und einfache Romane für Deutschlernende.`,
+Ich lese am liebsten kurze Geschichten über den Alltag und einfache Romane für Deutschlernende. Wenn ich ein spannendes Buch finde, lese ich oft bis spät in die Nacht.
+
+• Mögliche Frage 4 — Warum haben Sie diesen Beruf gewählt?:
+Ich habe diesen Beruf gewählt, weil ich schon als Kind gern anderen Menschen geholfen habe. Es ist ein sehr schönes Gefühl, wenn es den Patientinnen und Patienten wieder besser geht.
+
+• Mögliche Frage 5 — Wie oft lernen Sie Deutsch pro Woche?:
+Ich besuche dreimal pro Woche einen Abendkurs und lerne am Wochenende noch etwa zwei Stunden allein zu Hause. So vergesse ich die neuen Grammatikregeln nicht.`,
         sampleDialogueOrSpeechEn: `• Home Country?:
-I come from Morocco, more precisely from Casablanca. The city is by the sea and has many hours of sunshine all year round. My family still lives there and we call each other every week.
+I come from Morocco, more precisely from Casablanca. The city lies right by the sea and has many hours of sunshine all year round as well as lovely beaches. My parents and siblings still live there, so we call or text each other almost every day. In summer I visit my family for two weeks because I miss them very much.
 
 • Daily Routine?:
-My daily routine is quite busy, but well organized. In the morning I take the subway to work and in the afternoon I study German for an hour. In the evening I like to cook something warm.
+My daily routine is quite busy, yet very well organized. In the morning I get up at six o'clock, have a quick breakfast, and then take the subway to work. In the afternoon after my shift I study German for an hour so that I speak better and better. In the evening I like cooking something warm and relaxing with a cup of mint tea.
+
+• Hobbies?:
+In my free time I have several hobbies that bring me a lot of joy. Twice a week I go to the swimming pool in the evening because swimming is good for the back. In addition, on weekends I like baking sweet cookies or meeting my female friends for a long walk in the park.
 
 • Work / Studies?:
-I work as a nurse in a clinic. The profession is sometimes exhausting, but I really enjoy helping other people. Everyone in the team is very friendly.
+I work as a nurse in a large clinic in the city center. The profession is sometimes physically exhausting, but I really enjoy helping other people. All the doctors and colleagues on the team are very friendly and we support each other at work.
 
 • ... like buying ...:
-I like buying fresh fruit and spices at the market. In addition, I sometimes buy books in German because I want to improve my reading.
+I like buying fresh fruit, vegetables, and spices at the large weekly market because everything there is fresh and affordable. In addition, I sometimes buy bilingual books in German because through them I learn many new words and quickly improve my reading.
 
 • Future?:
-In the future I would like to take the B1 certificate. After that I want to start further training at the hospital and gain even more experience.
+In the future I would like to pass the B1 certificate soon because I need it for my next steps. After that I want to begin professional continuing training at the hospital and gain even more practical experience. Later I would maybe like to work in a pediatric ward.
 
 • Follow-Up Question 1 — What do you miss from your home country?:
-Most of all I miss my mother's cooking and the evenings together with my relatives.
+Most of all I miss my mother's traditional cooking and the long evenings together with my relatives. I also sometimes miss the sunny weather in winter here.
 
 • Follow-Up Question 2 — How long is your commute to work?:
-By subway it takes me about twenty minutes to reach the clinic.
+By subway it takes me about twenty minutes in the morning straight to the clinic. When the weather is nice, I sometimes ride the route by bicycle as well.
 
 • Follow-Up Question 3 — What kind of books do you like reading most?:
-I most like reading short stories and easy novels for German learners.`,
+I most like reading short stories about everyday life and easy novels for German learners. When I find an exciting book, I often read until late at night.
+
+• Follow-Up Question 4 — Why did you choose this profession?:
+I chose this profession because even as a child I liked helping other people. It is a very nice feeling when the patients get better again.
+
+• Follow-Up Question 5 — How often do you study German per week?:
+I attend an evening course three times a week and study on the weekend for another two hours alone at home. That way I don't forget the new grammar rules.`,
         durationMinutes: 5,
       },
       {
@@ -571,36 +601,46 @@ I most like reading short stories and easy novels for German learners.`,
             ]),
           },
         ],
-        sampleDialogueOrSpeech: `A: Hallo! Bald ist unser Deutschkurs fertig. Sollen wir eine Abschiedsparty für unsere Gruppe organisieren?
-B: Ja, super Idee! Wann passt es allen am besten? Vielleicht am Freitagabend direkt nach dem Unterricht?
-A: Am Freitagabend arbeiten einige Leute noch. Was denkst du über Samstagmittag um 14 Uhr?
-B: Samstag um 14 Uhr finde ich viel besser, weil dann niemand Stress hat.
-A: Gut, dann nehmen wir Samstagmittag. Wo wollen wir feiern? Im Café oder im Kursraum?
-B: Im Café wird es für zwanzig Personen ziemlich teuer. Ich schlage vor, dass wir den Kursraum reservieren.
-A: Das stimmt, im Kursraum haben wir genug Platz und Tische. Und was machen wir mit Essen und Trinken?
-B: Wir können zwei große Pizzen bestellen und ich kann einen Schokoladenkuchen backen.
-A: Toll! Dann bringe ich Wasser, Apfelsaft und Tee für alle mit.
-B: Perfekt. Brauchen wir auch ein Programm oder Musik?
-A: Ja, auf jeden Fall! Ich kann meine Box mitbringen, dann können wir internationale Musik hören.
-B: Gute Idee! Und wir können unsere Fotos vom Kursausflug auf dem Bildschirm zeigen.
-A: Das wird bestimmt lustig! Wollen wir auch ein Geschenk für unsere Lehrerin kaufen?
-B: Ja, unbedingt! Vielleicht einen Blumenstrauß und eine Karte von uns allen.
-A: Wunderbar! Dann schreibe ich heute Abend in unsere Kursgruppe und sage allen Bescheid.`,
-        sampleDialogueOrSpeechEn: `A: Hello! Soon our German course will be finished. Should we organize a farewell party for our group?
-B: Yes, great idea! When does it suit everyone best? Maybe on Friday evening right after class?
-A: On Friday evening some people are still working. What do you think about Saturday noon at 2 p.m.?
-B: I think Saturday at 2 p.m. is much better because then nobody is stressed.
-A: Good, then let's pick Saturday afternoon. Where do we want to celebrate? In a café or in the classroom?
-B: In a café it gets quite expensive for twenty people. I suggest that we reserve the classroom.
-A: That's true, in the classroom we have enough space and tables. And what shall we do about food and drinks?
-B: We can order two large pizzas and I can bake a chocolate cake.
-A: Great! Then I'll bring water, apple juice, and tea for everyone.
-B: Perfect. Do we also need an activity program or music?
-A: Yes, definitely! I can bring my speaker, then we can listen to international music.
-B: Good idea! And we can show our photos from the course excursion on the screen.
-A: That will surely be fun! Should we also buy a gift for our teacher?
-B: Yes, absolutely! Maybe a bouquet of flowers and a card from all of us.
-A: Wonderful! Then I will write in our course chat tonight and let everyone know.`,
+        sampleDialogueOrSpeech: `A: Hallo! Bald ist unser Deutschkurs fertig und alle haben hart gearbeitet. Sollen wir eine Abschiedsparty für unsere Gruppe organisieren?
+B: Ja, das ist eine super Idee! Wann passt es allen am besten? Vielleicht am Freitagabend direkt nach dem Unterricht?
+A: Am Freitagabend arbeiten einige Leute noch bis spät und sind müde. Was denkst du über Samstagmittag oder Sonntag?
+B: Am Sonntag haben viele Familienzeit. Ich finde Samstagmittag um 14 Uhr viel besser, weil dann niemand Stress hat.
+A: Gut, dann nehmen wir Samstag um 14 Uhr! Und wo wollen wir feiern? Im Kursraum, im Café oder bei mir zu Hause?
+B: Bei dir zu Hause wird es für zwanzig Personen leider zu eng, und im Café kostet alles ziemlich viel Geld.
+A: Das stimmt. Ich schlage vor, dass wir unsere Lehrerin fragen, ob wir den großen Kursraum benutzen dürfen.
+B: Perfekt, im Kursraum haben wir genug Tische, Stühle und zahlen keine Miete! Was machen wir mit Essen und Trinken?
+A: Wollen wir einfach ein paar große Pizzen bestellen oder lieber selbst kochen?
+B: Pizzen bestellen ist praktisch, und ich kann zu Hause einen großen Schokoladenkuchen backen. Vielleicht bringt jeder noch eine Kleinigkeit aus seinem Land mit?
+A: Toll! Und wer kümmert sich um die Getränke?
+B: Ich kann Mineralwasser, Apfelsaft und Cola besorgen. Kannst du Plastikteller und Servietten mitbringen?
+A: Na klar, das mache ich gern! Brauchen wir auch ein besonderes Programm oder Musik?
+B: Ja, auf jeden Fall! Ich bringe meine Musikbox mit, dann können wir internationale Lieder aus unseren Ländern hören.
+A: Super! Und was meinst du: Sollen wir auch die Fotos von unserem letzten Kursausflug auf dem Bildschirm zeigen?
+B: Das wird bestimmt richtig lustig! Außerdem können wir noch ein paar Spiele spielen oder ein kurzes Quiz machen.
+A: Gute Idee! Und wollen wir noch etwas Besonderes für unsere Lehrerin besorgen, zum Beispiel Blumen oder eine Karte?
+B: Ja, unbedingt! Wir kaufen zusammen einen schönen Blumenstrauß und alle unterschreiben eine große Dankeskarte.
+A: Wunderbar, dann haben wir an alles gedacht! Ich schreibe heute Abend in unsere Chatgruppe und sage allen Bescheid.
+B: Alles klar, danke dir! Bis Samstag um 14 Uhr im Kursraum. Tschüss!`,
+        sampleDialogueOrSpeechEn: `A: Hello! Soon our German course will be finished and everyone has worked hard. Should we organize a farewell party for our group?
+B: Yes, that is a great idea! When does it suit everyone best? Maybe on Friday evening right after class?
+A: On Friday evening some people still work until late and are tired. What do you think about Saturday noon or Sunday?
+B: On Sunday many have family time. I think Saturday noon at 2 p.m. is much better because then nobody is stressed.
+A: Good, then let's pick Saturday at 2 p.m.! And where do we want to celebrate? In the classroom, in a café, or at my home?
+B: At your home it unfortunately gets too crowded for twenty people, and in a café everything costs quite a lot of money.
+A: That's true. I suggest that we ask our teacher if we may use the large classroom.
+B: Perfect, in the classroom we have enough tables and chairs and pay no rent! What shall we do about food and drinks?
+A: Should we simply order a few large pizzas or rather cook ourselves?
+B: Ordering pizzas is practical, and I can bake a big chocolate cake at home. Maybe everyone can also bring a small dish from their country?
+A: Great! And who will take care of the drinks?
+B: I can get mineral water, apple juice, and cola. Can you bring paper plates and napkins?
+A: Of course, I'll gladly do that! Do we also need a special program or music?
+B: Yes, definitely! I'll bring my music speaker, then we can listen to international songs from our countries.
+A: Awesome! And what do you think: should we also show the photos from our last course excursion on the screen?
+B: That will surely be really fun! Furthermore, we can play a few games or do a short quiz.
+A: Good idea! And should we get something else special for our teacher, for example flowers or a card?
+B: Yes, absolutely! Together we'll buy a lovely bouquet of flowers and everyone will sign a big thank-you card.
+A: Wonderful, then we have thought of everything! I'll write in our group chat tonight and let everyone know.
+B: Alright, thank you! See you Saturday at 2 p.m. in the classroom. Bye!`,
         durationMinutes: 5,
       },
     ],
@@ -655,52 +695,70 @@ A: Wonderful! Then I will write in our course chat tonight and let everyone know
             ]),
           },
         ],
-        sampleDialogueOrSpeech: `• Wohnen?:
-Ich wohne seit vier Jahren in einer gemütlichen Wohnung im zweiten Stock. Sie hat zwei Schlafzimmer, ein Wohnzimmer und einen kleinen Balkon. Vom Balkon sehe ich direkt auf einen Park.
+        sampleDialogueOrSpeech: `• Familie?:
+Meine Eltern und meine zwei jüngeren Brüder wohnen ganz in meiner Nähe. Jeden Sonntag mittag essen wir zusammen bei meinen Eltern und erzählen uns, was in der Woche passiert ist. Wir helfen einander immer, wenn jemand ein Problem hat, und feiern alle Geburtstage zusammen.
 
 • Kochen & Essen?:
-Ich koche sehr gerne, besonders für Gäste. Am liebsten bereite ich Linsensuppe, gegrilltes Gemüse und frisches Brot zu. Fast Food esse ich nur selten.
+Ich koche sehr gerne, besonders wenn Freunde oder Verwandte zu Besuch kommen. Am liebsten bereite ich eine warme Linsensuppe, gegrilltes Gemüse und frisches Fladenbrot zu, weil das gesund und aromatisch schmeckt. Fast Food esse ich nur ganz selten, wenn ich einmal überhaupt keine Zeit habe.
 
-• Familie?:
-Meine Eltern und meine zwei Brüder wohnen in der Nähe. Jeden Sonntag essen wir zusammen zu Mittag und erzählen uns, was in der Woche passiert ist.
+• Sprachen?:
+Meine Muttersprache ist Persisch, aber ich spreche auch ein bisschen Englisch und lerne jetzt intensiv Deutsch. Seit einem Jahr besuche ich am Abend einen Sprachkurs, weil ich mich im Alltag noch sicherer ausdrücken möchte. Wenn ich neue Wörter höre, schreibe ich sie sofort auf.
+
+• Wohnen?:
+Ich wohne seit vier Jahren mit meinem Bruder zusammen in einer gemütlichen Wohnung im zweiten Stock. Sie hat zwei Schlafzimmer, ein helles Wohnzimmer, eine große Küche und einen kleinen Balkon. Vom Balkon aus sehe ich direkt auf einen grünen Park mit vielen Bäumen.
 
 • ... lese gern ...:
-Ich lese gern Rezepte, Kochbücher und kurze Zeitungsartikel. Abends vor dem Schlafen lese ich immer fünfzehn Minuten auf Deutsch.
+Ich lese gern verschiedene Rezepte, internationale Kochbücher und kurze Zeitungsartikel auf Deutsch. Abends vor dem Schlafen lese ich immer fünfzehn bis zwanzig Minuten lang, weil ich mich dabei sehr gut entspannen kann. Manchmal leihe ich mir auch Zeitschriften aus der Bibliothek aus.
 
 • Urlaub?:
-Letzten Sommer habe ich zwei Wochen Urlaub in Italien gemacht. Das Essen dort war fantastisch und ich habe viele alte Städte besichtigt.
+Letzten Sommer habe ich zwei Wochen Urlaub in Italien gemacht und bin mit dem Zug von Stadt zu Stadt gereist. Das Essen dort war fantastisch und ich habe viele alte Gebäude, Museen und Kirchen besichtigt. Nächstes Jahr möchte ich im Urlaub gerne ans Meer fahren und mich einfach erholen.
 
 • Mögliche Frage 1 — Welches Zimmer gefällt Ihnen in Ihrer Wohnung am besten?:
-Am besten gefällt mir die Küche, weil sie sehr hell ist und wir dort oft zusammen sitzen.
+Am besten gefällt mir unsere Küche, weil sie sehr hell ist und ein großes Fenster zum Garten hat. Außerdem stehen dort ein großer Holztisch und bequeme Stühle, wo wir oft stundenlang zusammen sitzen und Tee trinken.
 
 • Mögliche Frage 2 — Können Sie ein typisches Gericht aus Ihrem Land nennen?:
-Ja, zum Beispiel Couscous mit viel Gemüse. Das kocht man bei uns oft für Feste.
+Ja, zum Beispiel ein traditionelles Reisgericht mit Kräutern, Safran und zartem Gemüse. Das kocht man bei uns besonders gerne am Wochenende oder wenn Gäste eingeladen sind.
 
 • Mögliche Frage 3 — Wohin möchten Sie im nächsten Urlaub reisen?:
-Nächstes Jahr möchte ich gerne nach Wien fahren und dort Museen besuchen.`,
-        sampleDialogueOrSpeechEn: `• Housing?:
-I have been living for four years in a cozy apartment on the second floor. It has two bedrooms, a living room, and a small balcony. From the balcony I look directly onto a park.
+Nächstes Jahr möchte ich gerne für fünf Tage nach Wien fahren und dort berühmte Museen und Kaffeehäuser besuchen. Wenn das Geld reicht, fahre ich danach noch weiter nach Salzburg.
+
+• Mögliche Frage 4 — Wer kocht bei Ihnen in der Wohnung meistens?:
+Mein Bruder und ich teilen uns die Arbeit sehr fair. Unter der Woche kocht derjenige, der früher nach Hause kommt, und am Wochenende stehen wir meistens zusammen in der Küche.
+
+• Mögliche Frage 5 — Wie verbessern Sie Ihr Deutsch außerhalb des Kurses?:
+Ich schaue deutsche Kochsendungen im Fernsehen und höre morgens im Bus deutsche Nachrichten. Außerdem versuche ich beim Einkaufen auf dem Markt immer mit den Verkäufern zu sprechen.`,
+        sampleDialogueOrSpeechEn: `• Family?:
+My parents and my two younger brothers live very close to me. Every Sunday at noon we eat together at my parents' place and tell each other what happened during the week. We always help one another whenever someone has a problem and celebrate all birthdays together.
 
 • Cooking & Food?:
-I really like cooking, especially for guests. Most of all I prepare lentil soup, grilled vegetables, and fresh bread. I rarely eat fast food.
+I really like cooking, especially when friends or relatives come to visit. Most of all I prepare warm lentil soup, grilled vegetables, and fresh flatbread because that tastes healthy and aromatic. I eat fast food only very rarely when I have no time at all.
 
-• Family?:
-My parents and my two brothers live nearby. Every Sunday we eat lunch together and tell each other what happened during the week.
+• Languages?:
+My native language is Persian, but I also speak a bit of English and am now learning German intensively. For one year I have been attending an evening language course because I want to express myself even more confidently in daily life. Whenever I hear new words, I write them down immediately.
+
+• Housing?:
+I have been living together with my brother for four years in a cozy apartment on the second floor. It has two bedrooms, a bright living room, a large kitchen, and a small balcony. From the balcony I look directly onto a green park with many trees.
 
 • ... like reading ...:
-I like reading recipes, cookbooks, and short newspaper articles. In the evening before sleeping, I always read for fifteen minutes in German.
+I like reading different recipes, international cookbooks, and short newspaper articles in German. In the evening before sleeping, I always read for fifteen to twenty minutes because I can relax very well doing that. Sometimes I also borrow magazines from the library.
 
 • Vacation?:
-Last summer I took two weeks of vacation in Italy. The food there was fantastic and I visited many old cities.
+Last summer I took two weeks of vacation in Italy and traveled by train from city to city. The food there was fantastic and I visited many old buildings, museums, and churches. Next year I would like to travel to the sea on vacation and simply rest.
 
 • Follow-Up Question 1 — Which room do you like best in your apartment?:
-I like the kitchen best because it is very bright and we often sit together there.
+I like our kitchen best because it is very bright and has a large window facing the garden. In addition, there is a large wooden table and comfortable chairs where we often sit together for hours and drink tea.
 
 • Follow-Up Question 2 — Can you name a typical dish from your country?:
-Yes, for example couscous with lots of vegetables. In our country people often cook that for celebrations.
+Yes, for example a traditional rice dish with herbs, saffron, and tender vegetables. In our country people especially enjoy cooking that on weekends or when guests are invited.
 
 • Follow-Up Question 3 — Where would you like to travel on your next vacation?:
-Next year I would like to go to Vienna and visit museums there.`,
+Next year I would like to go to Vienna for five days and visit famous museums and coffeehouses there. If the budget allows, I'll travel onward to Salzburg afterward.
+
+• Follow-Up Question 4 — Who usually cooks in your apartment?:
+My brother and I share the work very fairly. During the week whoever gets home earlier cooks, and on the weekend we usually stand in the kitchen together.
+
+• Follow-Up Question 5 — How do you improve your German outside class?:
+I watch German cooking shows on TV and listen to German news on the bus in the morning. Also, when shopping at the market I always try to speak with the vendors.`,
         durationMinutes: 5,
       },
       {
@@ -747,36 +805,46 @@ Next year I would like to go to Vienna and visit museums there.`,
             ]),
           },
         ],
-        sampleDialogueOrSpeech: `A: Hallo! Wir haben doch gesagt, dass wir einen internationalen Kochabend machen wollen. Wann hast du Zeit?
-B: Nächsten Samstagabend passt es mir sehr gut. Da muss am nächsten Tag niemand früh aufstehen.
-A: Stimmt! Dann nehmen wir Samstag um 18 Uhr. Wo sollen wir kochen? Bei dir oder bei mir?
-B: Bei mir ist die Küche sehr klein. Wenn es für dich okay ist, können wir gern bei dir kochen.
-A: Klar, meine Küche hat einen großen Esstisch und zwei Backöfen. Welche Gerichte wollen wir kochen?
-B: Ich schlage vor, dass wir zuerst eine warme Gemüsesuppe machen. Und du?
-A: Super! Als Hauptgericht kann ich Reis mit Hähnchen und einer milden Soße kochen. Aber wir brauchen auch etwas Vegetarisches für Lena.
-B: Gute Idee, dann machen wir zusätzlich einen bunten Salat mit Olivenöl und Zitrone.
-A: Und zum Nachtisch können wir Obstsalat mit Vanilleeis servieren.
-B: Lecker! Wer kauft die Zutaten ein?
-A: Wir können am Samstagvormittag zusammen auf den Markt gehen. Dort bekommen wir frisches Gemüse und Gewürze.
-B: Ja, das mache ich gern. Soll ich auch Getränke mitbringen?
-A: Bitte ja, Mineralwasser, Apfelsaft und Tee wären super. Ich habe noch Servietten und Teller zu Hause.
-B: Dann fehlt uns nichts mehr. Ich freue mich schon sehr auf Samstagabend!
-A: Ich mich auch. Bis Samstag um 10 Uhr vor dem Markt!`,
-        sampleDialogueOrSpeechEn: `A: Hello! We did say that we wanted to do an international cooking evening. When do you have time?
-B: Next Saturday evening suits me very well. Nobody has to get up early the next day.
-A: True! Then let's choose Saturday at 6 p.m. Where should we cook? At your place or mine?
-B: At my place the kitchen is very small. If it is okay with you, we can gladly cook at your place.
-A: Sure, my kitchen has a large dining table and two ovens. Which dishes do we want to cook?
-B: I suggest that we first make a warm vegetable soup. And you?
-A: Great! As a main dish I can cook rice with chicken and a mild sauce. But we also need something vegetarian for Lena.
-B: Good idea, then we'll additionally make a colorful salad with olive oil and lemon.
-A: And for dessert we can serve fruit salad with vanilla ice cream.
-B: Delicious! Who will buy the ingredients?
-A: We can go to the market together on Saturday morning. There we can get fresh vegetables and spices.
-B: Yes, I'd love to do that. Should I bring drinks as well?
-A: Please yes, sparkling water, apple juice, and tea would be great. I still have napkins and plates at home.
-B: Then we aren't missing anything anymore. I am really looking forward to Saturday evening!
-A: Me too. See you Saturday at 10 a.m. in front of the market!`,
+        sampleDialogueOrSpeech: `A: Hallo! Wir haben doch gesagt, dass wir mit unseren Freunden einen internationalen Kochabend machen wollen. Wann hast du Zeit?
+B: Ich könnte am Freitagabend, am Samstagabend oder am Sonntagmittag. Was wäre für dich und unsere Freunde am besten?
+A: Am Freitagabend sind viele nach der Arbeit zu müde, und am Sonntagabend müssen alle früh schlafen. Samstagabend um 18 Uhr passt allen viel besser!
+B: Stimmt! Dann nehmen wir Samstag um 18 Uhr. Wo sollen wir kochen: bei mir, bei dir oder in der Schulküche?
+A: Die Schulküche ist am Wochenende leider geschlossen, und bei dir ist die Küche sehr klein für fünf Personen.
+B: Ja, das stimmt. Wenn es für dich okay ist, können wir gern bei dir zu Hause kochen.
+A: Sehr gern! Meine Küche hat einen großen Esstisch und zwei Backöfen. Welche Gerichte wollen wir als Vorspeise und Hauptgericht kochen?
+B: Ich schlage vor, dass wir zuerst eine warme Gemüsesuppe mit frischen Kräutern machen. Dazu einen bunten Salat mit Olivenöl und Zitrone!
+A: Super Idee! Als Hauptgericht kann ich Reis mit Hähnchen und einer milden Soße kochen. Aber wir brauchen auch etwas Vegetarisches für Lena.
+B: Kein Problem! Wir können für Lena extra Gemüse und Kichererbsen braten, das schmeckt jedem sehr gut.
+A: Und was machen wir als Dessert? Vielleicht einen Kuchen oder etwas Leichtes?
+B: Nach so viel Essen passt ein frischer Obstsalat mit Vanilleeis am besten!
+A: Lecker! Was müssen wir vorher noch alles besorgen?
+B: Wir brauchen frisches Gemüse, Reis, Gewürze, Obst und Eis. Gehen wir am Samstagvormittag zusammen auf den Markt?
+A: Ja, auf dem Markt sind Tomaten, Paprika und Kräuter viel frischer als im Supermarkt. Wer kauft die Getränke?
+B: Ich besorge Mineralwasser, Apfelsaft, Cola und Pfefferminztee für nach dem Essen.
+A: Brauchen wir sonst noch etwas für den Tisch? Ich habe noch bunte Servietten, Kerzen und genügend große Teller zu Hause.
+B: Vielleicht eine gute Musik-Playlist, damit die Stimmung beim Kochen schön gemütlich ist!
+A: Gute Idee, darum kümmere ich mich! Dann treffen wir uns am Samstag um 10 Uhr vor dem Markt zum Einkaufen.
+B: Abgemacht! Ich freue mich schon sehr auf unseren Kochabend. Bis Samstag!`,
+        sampleDialogueOrSpeechEn: `A: Hello! We did say that we wanted to host an international cooking evening with our friends. When do you have time?
+B: I could do Friday evening, Saturday evening, or Sunday noon. What would be best for you and our friends?
+A: On Friday evening many people are too tired after work, and on Sunday evening everyone has to sleep early. Saturday evening at 6 p.m. suits everyone much better!
+B: True! Then let's choose Saturday at 6 p.m. Where should we cook: at my place, at your place, or in the school kitchen?
+A: Unfortunately the school kitchen is closed on weekends, and at your place the kitchen is very small for five people.
+B: Yes, that's true. If it is okay with you, we can gladly cook at your place.
+A: With pleasure! My kitchen has a large dining table and two ovens. Which dishes do we want to cook as starter and main course?
+B: I suggest that we first make a warm vegetable soup with fresh herbs. Alongside it, a colorful salad with olive oil and lemon!
+A: Great idea! As a main dish I can cook rice with chicken and a mild sauce. But we also need something vegetarian for Lena.
+B: No problem! We can fry extra vegetables and chickpeas for Lena; everyone enjoys that very much.
+A: And what shall we make for dessert? Maybe a cake or something light?
+B: After so much food, a fresh fruit salad with vanilla ice cream fits best!
+A: Delicious! What else do we still need to get beforehand?
+B: We need fresh vegetables, rice, spices, fruit, and ice cream. Shall we go to the market together on Saturday morning?
+A: Yes, at the market tomatoes, peppers, and herbs are much fresher than in the supermarket. Who will buy the drinks?
+B: I will get mineral water, apple juice, cola, and peppermint tea for after the meal.
+A: Do we need anything else for the table? I still have colorful napkins, candles, and enough large plates at home.
+B: Maybe a good music playlist so the atmosphere while cooking is nice and cozy!
+A: Good idea, I'll take care of that! Then we'll meet on Saturday at 10 a.m. in front of the market to shop.
+B: Deal! I am already really looking forward to our cooking evening. See you Saturday!`,
         durationMinutes: 5,
       },
     ],
@@ -832,51 +900,69 @@ A: Me too. See you Saturday at 10 a.m. in front of the market!`,
           },
         ],
         sampleDialogueOrSpeech: `• Beruf?:
-Ich bin Informatiker und arbeite in einer kleinen Firma. Meine Arbeit ist interessant, aber ich sitze acht Stunden am Tag vor dem Computer. Deshalb brauche ich am Abend Bewegung.
+Ich bin Informatiker und arbeite seit zwei Jahren in einer kleinen Softwarefirma. Meine Arbeit ist sehr interessant, weil wir jeden Tag neue Programme testen, aber ich sitze acht Stunden vor dem Computer. Deshalb brauche ich am Abend viel frische Luft und Bewegung. Mit meinen Kollegen verstehe ich mich sehr gut und wir essen oft zusammen zu Mittag.
 
 • Sport & Natur?:
-Nach der Arbeit gehe ich dreimal pro Woche joggen oder spiele Badminton. Am Sonntag wandere ich gerne im Wald oder auf einem Berg, weil die frische Luft mir gut tut.
+Nach der Arbeit gehe ich dreimal pro Woche joggen oder spiele mit meinem Nachbarn Badminton. Am Sonntag wandere ich gerne im Wald oder auf einem Berg in der Nähe, weil die ruhige Natur mir sehr gut tut. Wenn ich den ganzen Tag draußen bin, fühle ich mich danach viel fitter und zufriedener.
+
+• Freunde?:
+Ich habe drei enge Freunde, die ich noch aus der Schulzeit kenne, und auch einige neue Freunde aus meinem Sportverein. Obwohl wir alle viel arbeiten, treffen wir uns mindestens einmal pro Woche zum Abendessen oder zum Kaffeetrinken. Im Sommer grillen wir oft zusammen im Garten oder spielen Brettspiele.
 
 • Verkehrsmittel?:
-Ich habe kein eigenes Auto. In der Stadt benutze ich jeden Tag die Straßenbahn oder mein Fahrrad. Für längere Strecken nehme ich fast immer den Zug.
+Ich habe kein eigenes Auto, weil es in der Stadt viele Staus und wenige Parkplätze gibt. Jeden Tag benutze ich die Straßenbahn oder fahre mit meinem Fahrrad zur Arbeit und zum Einkaufen. Für längere Reisen in andere Städte nehme ich fast immer den schnellen Zug, weil man darin bequem lesen kann.
 
 • ... fahre gern ...:
-Ich fahre gern mit dem Fahrrad am See entlang. Im Urlaub fahre ich auch gern mit dem Zug in andere Regionen, weil man dabei schön aus dem Fenster schauen kann.
+Ich fahre gern am Wochenende mit dem Fahrrad an einem Fluss oder See entlang, weil die Wege dort flach und ruhig sind. Im Urlaub fahre ich auch gern mit dem Zug in die Berge oder ans Meer, weil man durch das große Fenster die schöne Landschaft sehen kann.
 
 • Wetter?:
-Mein Lieblingswetter ist sonnig und mild, ungefähr zwanzig Grad. Bei starkem Regen bleibe ich lieber zu Hause und koche eine heiße Suppe.
+Mein Lieblingswetter ist sonnig und mild, ungefähr zwanzig Grad mit einem leichten Wind. Bei diesem Wetter kann man draußen sitzen, spazieren gehen oder Sport machen. Bei starkem Regen oder Sturm bleibe ich lieber gemütlich zu Hause, koche eine heiße Suppe und schaue einen Film.
 
 • Mögliche Frage 1 — Wie fahren Sie bei schlechtem Wetter zur Arbeit?:
-Wenn es regnet oder schneit, nehme ich die Straßenbahn. Die Haltestelle ist direkt vor meinem Haus.
+Wenn es stark regnet oder schneit, nehme ich die Straßenbahn, weil man darin trocken bleibt. Zum Glück liegt die Haltestelle direkt vor meinem Wohnhaus, sodass ich nur fünfzehn Minuten brauche.
 
 • Mögliche Frage 2 — Wandern Sie lieber allein oder mit Freunden?:
-Ich wandere meistens mit zwei Freunden zusammen, weil man sich unterwegs nett unterhalten kann.
+Ich wandere meistens mit zwei guten Freunden zusammen, weil man sich unterwegs nett unterhalten und gemeinsam Pausen machen kann. Außerdem ist es in den Bergen sicherer, wenn man nicht allein unterwegs ist.
 
 • Mögliche Frage 3 — Welche Jahreszeit mögen Sie am liebsten?:
-Am liebsten mag ich den Frühling, wenn alles grün wird und es nicht zu heiß ist.`,
+Am liebsten mag ich den Frühling, wenn alle Bäume grün werden und die Blumen blühen. Dann ist es draußen angenehm warm, aber noch nicht zu heiß zum Wandern.
+
+• Mögliche Frage 4 — Was nehmen Sie bei einer Wanderung immer mit?:
+In meinem Rucksack habe ich immer zwei Liter Wasser, ein paar Äpfel, Käsebrote und eine leichte Regenjacke. Natürlich trage ich auch immer feste Wanderschuhe, damit ich nicht ausrutsche.
+
+• Mögliche Frage 5 — Wie lange dauert Ihre Arbeitswoche?:
+Ich arbeite vierzig Stunden von Montag bis Freitag, meistens von halb neun bis siebzehn Uhr. Am Wochenende habe ich immer frei und muss keine E-Mails lesen.`,
         sampleDialogueOrSpeechEn: `• Profession?:
-I am a computer scientist and work in a small company. My work is interesting, but I sit in front of the computer for eight hours a day. Therefore I need exercise in the evening.
+I am a computer scientist and have been working at a small software company for two years. My work is very interesting because we test new programs every day, though I sit in front of the computer for eight hours. Therefore I need plenty of fresh air and exercise in the evening. I get along very well with my colleagues and we often eat lunch together.
 
 • Sports & Nature?:
-After work I go jogging three times a week or play badminton. On Sunday I like hiking in the forest or on a mountain because the fresh air is good for me.
+After work I go jogging three times a week or play badminton with my neighbor. On Sunday I like hiking in the forest or on a nearby mountain because quiet nature is very good for me. When I spend the whole day outdoors, I feel much fitter and happier afterward.
+
+• Friends?:
+I have three close friends whom I still know from school days, and also a few new friends from my sports club. Even though we all work a lot, we meet at least once a week for dinner or coffee. In summer we often barbecue together in the garden or play board games.
 
 • Means of Transport?:
-I do not own a car. In the city I use the tram or my bicycle every day. For longer distances I almost always take the train.
+I do not own a car because there are lots of traffic jams and few parking spots in the city. Every day I use the tram or ride my bicycle to work and for shopping. For longer trips to other cities I almost always take the fast train because you can read comfortably on it.
 
 • ... like riding / traveling ...:
-I like riding my bicycle along the lake. On vacation I also like traveling by train to other regions because you can look nicely out the window.
+I like riding my bicycle along a river or lake on the weekend because the paths there are flat and quiet. On vacation I also like traveling by train to the mountains or to the sea because you can see the lovely landscape through the large window.
 
 • Weather?:
-My favorite weather is sunny and mild, around twenty degrees. In heavy rain I prefer staying at home and cooking a hot soup.
+My favorite weather is sunny and mild, around twenty degrees with a light breeze. In this weather you can sit outside, go for a walk, or do sports. In heavy rain or storms I prefer staying cozily at home, cooking hot soup, and watching a movie.
 
 • Follow-Up Question 1 — How do you go to work in bad weather?:
-When it rains or snows, I take the tram. The stop is right in front of my house.
+When it rains heavily or snows, I take the tram because you stay dry inside. Fortunately the stop is right in front of my apartment building, so it only takes me fifteen minutes.
 
 • Follow-Up Question 2 — Do you prefer hiking alone or with friends?:
-I usually hike together with two friends because you can chat nicely along the way.
+I usually hike together with two good friends because you can chat nicely along the way and take breaks together. Plus it is safer in the mountains when you are not out alone.
 
 • Follow-Up Question 3 — Which season do you like most?:
-I like spring the most, when everything turns green and it is not too hot.`,
+I like spring the most, when all the trees turn green and the flowers bloom. Then it is pleasantly warm outside, yet not too hot for hiking.
+
+• Follow-Up Question 4 — What do you always take along on a hike?:
+In my backpack I always have two liters of water, a few apples, cheese sandwiches, and a light rain jacket. Of course I also always wear sturdy hiking boots so I don't slip.
+
+• Follow-Up Question 5 — How long is your workweek?:
+I work forty hours from Monday to Friday, mostly from 8:30 a.m. to 5:00 p.m. On the weekend I am always off and don't have to read emails.`,
         durationMinutes: 5,
       },
       {
@@ -923,34 +1009,46 @@ I like spring the most, when everything turns green and it is not too hot.`,
             ]),
           },
         ],
-        sampleDialogueOrSpeech: `A: Hast du nächste Woche Lust auf einen Ausflug in die Berge? Das Wetter soll sonnig sein.
-B: Oh ja, sehr gerne! Wohin genau wollen wir fahren? Vielleicht zum blauen Bergsee?
-A: Der Bergsee ist wunderschön! Und danach können wir noch auf eine Alm gehen und dort etwas Warmes essen.
-B: Klingt super! Wann fahren wir los? Ich denke, Samstag um 8 Uhr morgens wäre ideal.
-A: Einverstanden, dann haben wir den ganzen Tag Zeit und es ist noch nicht so voll.
-B: Wie wollen wir reisen? Mit dem Auto gibt es oft Stau. Sollen wir den Zug nehmen?
-A: Ja, mit dem Zug fahren wir entspannt in einer Stunde direkt bis ins Tal. Ich schaue nach den Fahrkarten.
-B: Danke! Und was müssen wir unbedingt einpacken?
-A: Auf jeden Fall gute Wanderschuhe, Sonnenbrillen und mindestens zwei Liter Wasser pro Person.
-B: Genau! Ich mache für uns beide Käsebrote und nehme Äpfel für den Weg mit.
-A: Das ist sehr nett von dir. Sollen wir auch eine leichte Regenjacke einpacken?
-B: Ja, in den Bergen wird es am Nachmittag oft windig. Eine Jacke ist immer vernünftig.
-A: Perfekt! Dann treffen wir uns am Samstag um 7:45 Uhr vor dem Bahnhof.
-B: Alles klar, ich freue mich auf unsere Wanderung!`,
-        sampleDialogueOrSpeechEn: `A: Do you feel like going on a trip to the mountains next week? The weather is supposed to be sunny.
-B: Oh yes, gladly! Where exactly do we want to go? Maybe to the blue mountain lake?
-A: The mountain lake is gorgeous! And afterward we can go up to an alpine pasture and eat something warm there.
-B: Sounds awesome! When do we set off? I think Saturday at 8 a.m. would be ideal.
-A: Agreed, then we have the whole day and it is not so crowded yet.
-B: How do we want to travel? By car there are often traffic jams. Should we take the train?
-A: Yes, by train we travel relaxed in one hour straight to the valley. I will check the tickets.
-B: Thanks! And what do we definitely need to pack?
-A: Definitely good hiking boots, sunglasses, and at least two liters of water per person.
-B: Exactly! I will make cheese sandwiches for both of us and bring apples for the trail.
-A: That is very kind of you. Should we also pack a light rain jacket?
-B: Yes, in the mountains it often gets windy in the afternoon. A jacket is always sensible.
-A: Perfect! Then we'll meet on Saturday at 7:45 a.m. in front of the train station.
-B: Alright, I am looking forward to our hike!`,
+        sampleDialogueOrSpeech: `A: Hast du nächste Woche Lust auf einen Ausflug in die Berge? Der Wetterbericht sagt, dass die Sonne scheinen soll.
+B: Oh ja, sehr gerne! Wohin genau wollen wir fahren: zum blauen Bergsee, auf eine Alm oder in das kleine Bergdorf?
+A: Im Bergdorf waren wir schon letzten Herbst. Ich schlage vor, dass wir zuerst zum Bergsee wandern und dort Fotos machen.
+B: Der Bergsee ist wunderschön! Und am Mittag können wir dann weiter auf eine Alm gehen und dort etwas Warmes essen.
+A: Klingt super! Wann wollen wir abfahren? Passt es dir am Samstag um 8 Uhr morgens, am Samstagmittag oder lieber am Sonntag früh?
+B: Samstagmittag ist zu spät für eine lange Wanderung. Samstag um 8 Uhr früh wäre ideal, weil wir dann den ganzen Tag Zeit haben.
+A: Einverstanden, am Samstagmorgen sind die Wege auch noch schön ruhig und leer! Und wie sollen wir reisen?
+B: Wir können mit dem Zug, dem Bus oder meinem Auto fahren. Was denkst du?
+A: Mit dem Auto gibt es am Wochenende oft Stau auf der Landstraße, und der Bus fährt nur selten. Mit dem Zug kommen wir in einer Stunde direkt bis ins Tal!
+B: Das stimmt, im Zug können wir uns entspannt unterhalten. Ich schaue heute Abend gleich im Internet nach den Zugtickets.
+A: Danke! Und was müssen wir für die Berge unbedingt einpacken?
+B: Auf jeden Fall feste Wanderschuhe, eine Sonnenbrille und warme Socken, weil die Wege im Wald manchmal steinig sind.
+A: Vergessen wir nicht genügend Essen und Wasser! Jeder braucht mindestens zwei Liter Wasser für den Aufstieg.
+B: Richtig! Ich mache für uns beide Käsebrote und kaufe frische Äpfel und Müsliriegel für den Weg.
+A: Das ist sehr nett von dir. Sollen wir sicherheitshalber noch etwas einpacken, zum Beispiel eine leichte Regenjacke und ein kleines Pflaster?
+B: Ja, in den Bergen wechselt das Wetter am Nachmittag oft schnell und es wird windig. Eine Regenjacke ist immer vernünftig.
+A: Perfekt! Und denkst du an deine Kamera oder ein Ladekabel für das Handy?
+B: Klar, meine Powerbank stecke ich auch in den Rucksack.
+A: Dann haben wir wirklich alles geplant: Samstag 8 Uhr abfahren, mit dem Zug zum Bergsee und auf die Alm!
+B: Alles klar, treffen wir uns um 7:45 Uhr vor dem Haupteingang am Bahnhof. Ich freue mich schon sehr auf unsere Wanderung!`,
+        sampleDialogueOrSpeechEn: `A: Do you feel like going on a trip to the mountains next week? The weather forecast says the sun is supposed to shine.
+B: Oh yes, gladly! Where exactly do we want to go: to the blue mountain lake, up to an alpine pasture, or to the small mountain village?
+A: We already went to the mountain village last autumn. I suggest that we hike to the mountain lake first and take photos there.
+B: The mountain lake is gorgeous! And at noon we can continue up to an alpine pasture and eat something warm there.
+A: Sounds awesome! When do we want to set off? Does Saturday at 8 a.m. in the morning, Saturday noon, or rather Sunday early work for you?
+B: Saturday noon is too late for a long hike. Saturday at 8 a.m. early would be ideal because then we have the whole day.
+A: Agreed, on Saturday morning the trails are still nice and quiet and empty too! And how should we travel?
+B: We can go by train, by bus, or in my car. What do you think?
+A: By car there are often traffic jams on the country road on weekends, and the bus only runs rarely. By train we get straight into the valley in one hour!
+B: That is true, on the train we can chat comfortably. Tonight I will look up the train tickets online right away.
+A: Thanks! And what do we definitely need to pack for the mountains?
+B: Definitely sturdy hiking boots, sunglasses, and warm socks because the trails in the forest are sometimes rocky.
+A: Let's not forget enough food and water! Everyone needs at least two liters of water for the climb.
+B: Right! I will make cheese sandwiches for both of us and buy fresh apples and granola bars for the trail.
+A: That is very kind of you. Just to be safe, should we pack anything else, for example a light rain jacket and a small bandage?
+B: Yes, in the mountains the weather often changes quickly in the afternoon and gets windy. A rain jacket is always sensible.
+A: Perfect! And will you remember your camera or a charging cable for your phone?
+B: Sure, I'll put my power bank in the backpack too.
+A: Then we have really planned everything: depart Saturday at 8 a.m., by train to the mountain lake and the alpine pasture!
+B: Alright, let's meet at 7:45 a.m. in front of the main entrance at the train station. I am really looking forward to our hike!`,
         durationMinutes: 5,
       },
     ],
@@ -1006,51 +1104,69 @@ B: Alright, I am looking forward to our hike!`,
           },
         ],
         sampleDialogueOrSpeech: `• Gesundheit?:
-Gesundheit ist für mich sehr wichtig. Ich gehe jeden Tag mindestens dreißig Minuten zu Fuß und esse viel frisches Gemüse. Außerdem rauche ich nicht.
+Gesundheit ist für mich im Alltag sehr wichtig, weil man nur dann genug Kraft für die Arbeit und das Lernen hat. Ich gehe jeden Tag mindestens dreißig Minuten zu Fuß und esse viel frisches Gemüse sowie Obst. Außerdem trinke ich zwei Liter Wasser am Tag, rauche nicht und schlafe nachts mindestens sieben Stunden.
 
 • Tagesablauf?:
-Ich stehe um 7 Uhr auf und frühstücke in Ruhe. Von 8:30 bis 12:30 Uhr besuche ich meinen Deutschkurs. Am Nachmittag erledige ich Einkäufe und mache meine Hausaufgaben.
+Mein Tagesablauf ist von Montag bis Freitag fast immer gleich. Ich stehe um sieben Uhr auf, dusche und frühstücke in Ruhe. Von halb neun bis halb eins besuche ich meinen Deutschkurs in der Stadt. Am Nachmittag erledige ich Einkäufe, koche zu Hause und mache anschließend meine Hausaufgaben für den nächsten Tag.
 
 • Musik?:
-Ich höre fast jeden Tag Musik, besonders Pop und ruhige Gitarrenmusik. Wenn ich traurig oder müde bin, gibt mir gute Musik neue Energie.
+Ich höre fast jeden Tag Musik, besonders beim Kochen, Aufräumen oder in der Straßenbahn. Am liebsten höre ich moderne Popmusik und ruhige Gitarrenlieder, weil man dabei gut träumen kann. Wenn ich nach einem langen Tag müde bin, gibt mir gute Musik sofort wieder neue Energie und gute Laune.
+
+• Wochenende?:
+Am Wochenende möchte ich mich immer ein wenig erholen und Zeit draußen verbringen. Am Samstagvormittag gehe ich oft auf den Bauernmarkt und putze danach meine Wohnung. Am Sonntag schlafe ich lange, rufe meine Familie an und gehe bei schönem Wetter im großen Stadtpark spazieren.
 
 • ... treffe gern ...:
-Ich treffe gern meine Nachbarn und Kurskollegen im Park. Manchmal spielen wir Tischtennis oder trinken zusammen einen Kaffee in der Sonne.
+Ich treffe gern meine Nachbarn und Kurskollegen nach dem Unterricht oder am Wochenende im Park. Manchmal spielen wir gemeinsam Tischtennis auf den Steintischen oder trinken zusammen einen Kaffee in der Sonne. Dabei sprechen wir fast immer Deutsch und lernen voneinander neue Ausdrücke.
 
 • Lernen?:
-Beim Deutschlernen schreibe ich neue Wörter immer in ein kleines Heft mit Beispielsätzen. So kann ich die Grammatik schneller verstehen und mir Wörter besser merken.
+Beim Deutschlernen schreibe ich neue Wörter immer in ein kleines Notizheft mit Artikeln und kurzen Beispielsätzen. So kann ich die Grammatik schneller verstehen und mir neue Ausdrücke viel besser merken. Außerdem höre ich jeden Abend zehn Minuten einfache deutsche Podcasts oder sehe kurze Videos mit Untertiteln.
 
 • Mögliche Frage 1 — Was machen Sie am liebsten zur Entspannung?:
-Zur Entspannung trinke ich am Abend einen Kräutertee und höre leise Musik.
+Zur Entspannung trinke ich am Abend einen warmen Kräutertee und höre leise Instrumentalmusik auf dem Sofa. Manchmal lese ich auch ein paar Seiten in einem leichten Roman, bevor ich schlafen gehe.
 
 • Mögliche Frage 2 — Wie viele Stunden schlafen Sie pro Nacht?:
-Normalerweise schlafe ich sieben bis acht Stunden, dann bin ich am Morgen fit.
+Normalerweise schlafe ich sieben bis acht Stunden pro Nacht, weil ich sonst am nächsten Morgen im Kurs unkonzentriert bin. Am Wochenende schlafe ich meistens sogar neun Stunden lang.
 
 • Mögliche Frage 3 — Lernen Sie lieber in einer Gruppe oder allein?:
-Vokabeln lerne ich lieber allein, aber Sprechen übe ich am liebsten in der Gruppe.`,
+Neue Vokabeln und Grammatikregeln lerne ich lieber allein in Ruhe am Schreibtisch. Aber das Sprechen und Hören übe ich viel lieber in der Gruppe, weil man zusammen mehr Spaß hat und Fehler direkt korrigieren kann.
+
+• Mögliche Frage 4 — Essen Sie oft Süßigkeiten oder Fast Food?:
+Unter der Woche versuche ich, gesund zu essen und fast keine Süßigkeiten zu kaufen. Nur wenn ich am Sonntag Freunde treffe, esse ich sehr gerne ein Stück Apfelkuchen mit Sahne.
+
+• Mögliche Frage 5 — Welche Sportarten machen Sie regelmäßig?:
+Ich jogge zweimal in der Woche eine halbe Stunde durch den Park und fahre fast jeden Tag mit dem Fahrrad zum Einkaufen. Im Sommer gehe ich zusätzlich sehr gerne schwimmen.`,
         sampleDialogueOrSpeechEn: `• Health?:
-Health is very important to me. Every day I walk for at least thirty minutes and eat plenty of fresh vegetables. In addition, I do not smoke.
+Health is very important to me in daily life because only then do you have enough strength for work and studying. Every day I walk for at least thirty minutes and eat plenty of fresh vegetables and fruit. In addition, I drink two liters of water a day, do not smoke, and sleep at least seven hours at night.
 
 • Daily Schedule?:
-I get up at 7 o'clock and have breakfast calmly. From 8:30 to 12:30 p.m. I attend my German course. In the afternoon I run errands and do my homework.
+My daily schedule is almost always the same from Monday to Friday. I get up at seven o'clock, take a shower, and have breakfast calmly. From 8:30 a.m. to 12:30 p.m. I attend my German course in the city. In the afternoon I run errands, cook at home, and afterward do my homework for the next day.
 
 • Music?:
-I listen to music almost every day, especially pop and calm guitar music. When I am sad or tired, good music gives me new energy.
+I listen to music almost every day, especially while cooking, tidying up, or on the tram. Most of all I listen to modern pop music and calm guitar songs because they help you dream nicely. When I am tired after a long day, good music immediately gives me new energy and a good mood again.
+
+• Weekend?:
+On the weekend I always want to rest a little and spend time outdoors. On Saturday morning I often go to the farmers market and clean my apartment afterward. On Sunday I sleep in, call my family, and go for a walk in the big city park when the weather is nice.
 
 • ... like meeting ...:
-I like meeting my neighbors and course colleagues in the park. Sometimes we play table tennis or drink coffee together in the sun.
+I like meeting my neighbors and course colleagues after class or on the weekend in the park. Sometimes we play table tennis together on the stone tables or drink coffee together in the sun. While doing so we almost always speak German and learn new expressions from one another.
 
 • Learning?:
-When learning German, I always write new words in a small notebook with example sentences. That way I can understand the grammar faster and remember words better.
+When learning German, I always write new words in a small notebook with articles and short example sentences. That way I can understand the grammar faster and remember new expressions much better. In addition, every evening I listen for ten minutes to simple German podcasts or watch short videos with subtitles.
 
 • Follow-Up Question 1 — What do you like to do most to relax?:
-To relax, I drink herbal tea in the evening and listen to quiet music.
+To relax, I drink warm herbal tea in the evening and listen to quiet instrumental music on the sofa. Sometimes I also read a few pages in an easy novel before going to sleep.
 
 • Follow-Up Question 2 — How many hours do you sleep per night?:
-Normally I sleep seven to eight hours, then I am energized in the morning.
+Normally I sleep seven to eight hours per night because otherwise I am unfocused in class the next morning. On the weekend I usually even sleep for nine hours.
 
 • Follow-Up Question 3 — Do you prefer studying in a group or alone?:
-I prefer studying vocabulary alone, but I like practicing speaking in a group best.`,
+I prefer studying new vocabulary and grammar rules alone quietly at my desk. However, I much prefer practicing speaking and listening in a group because together you have more fun and can correct mistakes right away.
+
+• Follow-Up Question 4 — Do you often eat sweets or fast food?:
+During the week I try to eat healthily and buy almost no sweets. Only when I meet friends on Sunday do I really enjoy eating a slice of apple cake with cream.
+
+• Follow-Up Question 5 — Which sports do you do regularly?:
+Twice a week I jog through the park for half an hour and ride my bicycle to go shopping almost every day. In summer I additionally really enjoy going swimming.`,
         durationMinutes: 5,
       },
       {
@@ -1097,32 +1213,46 @@ I prefer studying vocabulary alone, but I like practicing speaking in a group be
             ]),
           },
         ],
-        sampleDialogueOrSpeech: `A: Hallo! Wir wollen doch bald einen Sporttag im Park organisieren. Welcher Tag wäre dafür gut?
-B: Ich finde, Sonntagvormittag um 10 Uhr ist super. Da ist die Luft noch frisch und es ist noch nicht zu warm.
-A: Gute Idee! Um 10 Uhr sind bestimmt alle wach. Welche Sportarten wollen wir anbieten?
-B: Ich schlage vor, dass wir zuerst ein bisschen Fußball und danach Volleyball spielen. Da können viele gleichzeitig mitmachen.
-A: Genau, und für die Leute, die nicht gern Ballspiele machen, können wir Federball mitnehmen.
-B: Das gefällt mir! Sollen wir nur unseren Kurs einladen oder auch Freunde und Familien?
-A: Wenn Familien und Freunde mitkommen, macht es noch mehr Spaß. Wir haben im Park ja genug Platz auf der großen Wiese.
-B: Stimmt! Was machen wir mit Essen und Trinken? Nach dem Sport hat jeder Durst.
-A: Jeder bringt seine eigene Wasserflasche mit, und wir kaufen gemeinsam Bananen, Äpfel und Müsliriegel.
-B: Super, gesundes Essen passt perfekt zu einem Sporttag. Ich bringe außerdem eine große Picknickdecke mit.
-A: Toll! Hast du auch einen Fußball und ein Volleyballnetz?
-B: Den Fußball habe ich, aber ein Netz leider nicht. Wir können einfach im Kreis spielen.
-A: Kein Problem! Dann schreibe ich jetzt alle wichtigen Infos in unsere Gruppe. Bis Sonntag um 10 Uhr im Park!`,
-        sampleDialogueOrSpeechEn: `A: Hello! We do want to organize a sports day in the park soon. Which day would be good for that?
-B: I think Sunday morning at 10 a.m. is great. The air is still fresh then and it is not too warm yet.
-A: Good idea! By 10 a.m. everyone is surely awake. Which sports do we want to offer?
-B: I suggest that we play soccer first and volleyball afterward. Lots of people can participate at the same time.
-A: Exactly, and for the people who do not like ball games, we can bring badminton.
-B: I like that! Should we invite only our course or also friends and families?
-A: If families and friends come along, it is even more fun. After all, we have enough space on the big lawn in the park.
-B: True! What shall we do about food and drinks? After sports everyone is thirsty.
-A: Everyone brings their own water bottle, and together we'll buy bananas, apples, and granola bars.
-B: Great, healthy food fits a sports day perfectly. I will also bring a large picnic blanket.
-A: Awesome! Do you also have a soccer ball and a volleyball net?
-B: I have the soccer ball, but unfortunately no net. We can simply play in a circle.
-A: No problem! Then I will write all the important info in our group chat now. See you Sunday at 10 a.m. in the park!`,
+        sampleDialogueOrSpeech: `A: Hallo! Wir wollen doch mit unserer Lerngruppe bald einen Sporttag im Park organisieren. Welcher Tag wäre dafür gut?
+B: Wir könnten ihn am Samstagnachmittag, am Sonntagvormittag oder an einem Feiertag machen. Was meinst du?
+A: Am Samstagnachmittag gehen viele einkaufen, und ein Feiertag ist erst in drei Wochen. Sonntagvormittag um 10 Uhr ist super, weil die Luft dann noch frisch ist!
+B: Gute Idee! Um 10 Uhr sind alle wach und die Wiese im Stadtpark ist noch frei. Welche Sportarten wollen wir anbieten?
+A: Ich schlage vor, dass wir zuerst ein kleines Fußballspiel in zwei Teams machen. Spielst du auch gern Fußball?
+B: Ja, sehr gern! Aber manche mögen vielleicht lieber Volleyball oder Spiele ohne großen Ball.
+A: Stimmt! Dann nehmen wir außerdem einen Volleyball und Federball-Schläger mit, und wer möchte, kann zusammen eine Runde um den Park laufen.
+B: Das gefällt mir, so ist für jeden etwas dabei! Sollen wir nur unseren Kurs einladen oder auch Freunde und Familien?
+A: Wenn nur der Kurs kommt, sind wir vielleicht nur acht Personen. Ich finde es viel schöner, wenn auch Freunde und Kinder mitmachen dürfen!
+B: Genau, auf der großen Wiese im Park gibt es ja genug Platz für alle, und die Kinder können auch Ball spielen.
+A: Was machen wir mit Essen und Trinken? Nach viel Bewegung hat jeder schnell Hunger und Durst.
+B: Beim Sport braucht jeder vor allem viel Wasser und vielleicht Apfelsaft.
+A: Genau, jeder bringt seine eigene Wasserflasche mit, und wir beide kaufen für die Pause frische Bananen, Äpfel, Orangen und Müsliriegel.
+B: Super, gesundes Obst und Snacks passen perfekt zu einem Sporttag! Wollen wir noch etwas anderes organisieren?
+A: Ich bringe eine große Picknickdecke und eine kleine Erste-Hilfe-Tasche mit Pflastern mit, falls jemand hinfällt.
+B: Sehr vernünftig! Hast du zu Hause auch einen guten Fußball und ein Volleyballnetz?
+A: Einen Fußball und zwei Federballschläger habe ich im Keller, aber ein Volleyballnetz leider nicht.
+B: Kein Problem, dann spielen wir Volleyball einfach im großen Kreis ohne Netz! Ich bringe auch meine kleine Musikbox für die Pausen mit.
+A: Klasse! Dann schreibe ich jetzt alle wichtigen Infos und die Treffzeit in unsere Gruppe, damit sich alle anmelden können.
+B: Perfekt! Bis nächsten Sonntag um 10 Uhr vor dem Parkeingang. Tschüss!`,
+        sampleDialogueOrSpeechEn: `A: Hello! We do want to organize a sports day in the park soon with our study group. Which day would be good for that?
+B: We could hold it on Saturday afternoon, Sunday morning, or on a public holiday. What do you think?
+A: On Saturday afternoon many people go shopping, and a public holiday isn't for three weeks. Sunday morning at 10 a.m. is great because the air is still fresh then!
+B: Good idea! By 10 a.m. everyone is awake and the lawn in the city park is still free. Which sports do we want to offer?
+A: I suggest that we first play a short soccer match in two teams. Do you like playing soccer too?
+B: Yes, very much! Though some people might prefer volleyball or games without a big ball.
+A: True! Then we will also bring a volleyball and badminton rackets, and whoever wants can go for a jog around the park together.
+B: I like that, that way there is something for everyone! Should we invite only our course or also friends and families?
+A: If only the course comes, we might be just eight people. I think it is much nicer if friends and children are allowed to join as well!
+B: Exactly, on the big lawn in the park there is plenty of space for everyone, and the children can play ball too.
+A: What shall we do about food and drinks? After lots of exercise everyone quickly gets hungry and thirsty.
+B: During sports everyone mainly needs plenty of water and maybe apple juice.
+A: Exactly, everyone brings their own water bottle, and the two of us will buy fresh bananas, apples, oranges, and granola bars for the break.
+B: Great, healthy fruit and snacks fit a sports day perfectly! Should we organize anything else?
+A: I'll bring a large picnic blanket and a small first-aid pouch with bandages in case someone falls.
+B: Very sensible! Do you also have a good soccer ball and a volleyball net at home?
+A: I have a soccer ball and two badminton rackets in the basement, but unfortunately no volleyball net.
+B: No problem, then we'll simply play volleyball in a big circle without a net! I'll also bring my small speaker for the breaks.
+A: Great! Then I'll write all the important info and the meeting time in our group chat now so everyone can sign up.
+B: Perfect! See you next Sunday at 10 a.m. in front of the park entrance. Bye!`,
         durationMinutes: 5,
       },
     ],

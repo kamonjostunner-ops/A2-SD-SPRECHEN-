@@ -176,7 +176,7 @@ interface ExamContextType {
 
 const ExamContext = createContext<ExamContextType | undefined>(undefined);
 
-const A2_STORAGE_KEY = 'a2_osd_exam_sets_v3';
+const A2_STORAGE_KEY = 'a2_osd_exam_sets_v4';
 const LEGACY_STORAGE_KEYS = [
   'a1_exam_sets_v1',
   'a1_osd_exam_sets_v1',
@@ -194,6 +194,7 @@ const LEGACY_STORAGE_KEYS = [
   'a1_osd_exam_sets_v22',
   'a2_osd_exam_sets_v1',
   'a2_osd_exam_sets_v2',
+  'a2_osd_exam_sets_v3',
 ];
 
 function loadStoredA2Sets(defaults: ExamSet[]): ExamSet[] {
@@ -202,7 +203,10 @@ function loadStoredA2Sets(defaults: ExamSet[]): ExamSet[] {
     let isUpgradeFromV1 = false;
 
     if (!stored) {
-      const prevA2 = localStorage.getItem('a2_osd_exam_sets_v2') || localStorage.getItem('a2_osd_exam_sets_v1');
+      const prevA2 =
+        localStorage.getItem('a2_osd_exam_sets_v3') ||
+        localStorage.getItem('a2_osd_exam_sets_v2') ||
+        localStorage.getItem('a2_osd_exam_sets_v1');
       if (prevA2) {
         stored = prevA2;
         isUpgradeFromV1 = true;

@@ -2160,9 +2160,9 @@ STRUKTURVORGABEN (ÖSD ZERTIFIKAT A2):
    - \`aufgabe1Topics\`: Genau 6 kurze deutsche A2-Themenblasen-Beschriftungen (1–3 Wörter, z.B. "Beruf?", "Sprachen?", "... mache gern ...", "Reisen?", "Wohnen?", "Familie?").
    - \`aufgabe1UsefulPhrases\`: 6 natürliche deutsche A2-Sätze passend zu den Blasen (mit Konnektoren wie "weil", "deshalb", "wenn").
    - \`aufgabe1UsefulPhrasesEn\`: 6 exakte englische Übersetzungen in derselben Reihenfolge.
-   - \`aufgabe1SampleDe\`: 5 ausformulierte Themenblöcke UND 3 "Mögliche Frage"-Blöcke im EXAKTEN Format:
-     "• Thema?:\nAntwort in 3-4 zusammenhängenden A2-Sätzen.\n\n• Thema 2?:\n...\n\n• Mögliche Frage 1 — ...?:\nAntwort.\n\n• Mögliche Frage 2 — ...?:\nAntwort.\n\n• Mögliche Frage 3 — ...?:\nAntwort."
-   - \`aufgabe1SampleEn\`: Vollständige englische Übersetzung im exakt gleichen Blockformat ("• Topic?:\n..." + "• Follow-Up Question 1 — ...?:\n...").
+   - \`aufgabe1SampleDe\`: ALLE 6 Themenblöcke ausformuliert (jeder Block mit 4–5 zusammenhängenden A2-Sätzen, ca. 45–65 Wörter, mit Konnektoren wie "weil", "deshalb", "wenn", "dass") UND 5 "Mögliche Frage"-Blöcke (je 2–3 vollständige A2-Sätze als Antwort) im EXAKTEN Format:
+     "• Thema 1?:\nAntwort in 4-5 zusammenhängenden A2-Sätzen.\n\n• Thema 2?:\n...\n\n(alle 6 Themen)\n\n• Mögliche Frage 1 — ...?:\nAntwort in 2-3 Sätzen.\n\n• Mögliche Frage 2 — ...?:\nAntwort.\n\n• Mögliche Frage 3 — ...?:\nAntwort.\n\n• Mögliche Frage 4 — ...?:\nAntwort.\n\n• Mögliche Frage 5 — ...?:\nAntwort."
+   - \`aufgabe1SampleEn\`: Vollständige englische Übersetzung mit exakt derselben Anzahl und Reihenfolge der Blöcke ("• Topic 1?:\n..." + "• Follow-Up Question 1 — ...?:\n..." bis Frage 5).
 3. Aufgabe 2 | Gemeinsam eine Aufgabe lösen (Aushandlungsgespräch — 10 Punkte):
    - \`aufgabe2SituationDe\`: Beginnt mit "Situation: Sie und Ihre Gesprächspartnerin/Ihr Gesprächspartner möchten gemeinsam ... Besprechen Sie alle Punkte in der Tabelle."
    - \`aufgabe2SituationEn\`: Exakte englische Übersetzung.
@@ -2170,8 +2170,8 @@ STRUKTURVORGABEN (ÖSD ZERTIFIKAT A2):
    - \`aufgabe2GridRows\`: GENAU 4 Zeilen für das 4x3-Planungsraster, jede Zeile hat \`question\` (z.B. "Wann?", "Wo?", "Essen & Trinken?", "Was mitnehmen?") und \`options\` (GENAU 3 kurze deutsche Stichwörter, z.B. ["Samstag", "Sonntag", "Freitag"]). Die 3. Option der 4. Zeile darf gerne "noch etwas?" sein.
    - \`aufgabe2UsefulPhrases\`: 6 nützliche deutsche A2-Redemittel für Vorschläge, Zustimmung und Einwände.
    - \`aufgabe2UsefulPhrasesEn\`: 6 exakte englische Übersetzungen in derselben Reihenfolge.
-   - \`aufgabe2DialogueDe\`: Authentischer 12–16 Zeilen Aushandlungsdialog auf A2-Niveau, jede Zeile beginnt abwechselnd mit "A: " oder "B: " und bespricht alle 4 Fragen der Tabelle.
-   - \`aufgabe2DialogueEn\`: Exakte englische Zeilenübersetzung ("A: ...\nB: ...").
+   - \`aufgabe2DialogueDe\`: Authentischer 18–22 Zeilen Aushandlungsdialog auf A2-Niveau, jede Zeile beginnt abwechselnd mit "A: " oder "B: " und wägt alle 4 Zeilen und Optionen der Tabelle interaktiv ab (Vorschlag, Rückfrage, Begründung, Aufgabenteilung, Verabschiedung).
+   - \`aufgabe2DialogueEn\`: Exakte 1:1 englische Zeilenübersetzung in identischer Zeilenanzahl ("A: ...\nB: ...").
 `;
 
     try {
